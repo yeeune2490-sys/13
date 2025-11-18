@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>성예은</title>
+	<style>
+		html{scroll-behavior: smooth;}
+	    p{font-size: 18px;}
+		body{overflow-x: hidden;
+		     font-family:'pretendard', sans-serif;
+		     text-align: center;
+		     line-height: 1.5;
+		     margin: 0px;
+		     background: black;
+		     color: white;
+		     padding: 0;
+		     }
+		.span{display: flex;
+	          gap: 275px;
+	          position: fixed;
+	          z-index: 9999;
+	          padding: 10px;
+	          background-color:rgba(0,0,0,0.5);
+	          }
+	    .bg{background-image: url('1.png');
+	       background-size: cover;
+	       background-attachment: fixed;
+	       background-position: center;
+	       margin: 0px 0px 30px;
+	       }
+	    .bg1{background-image: url('3.png');
+			 background-repeat: no-repeat;
+			 background-size: contain;
+			 background-position: center;
+			 height: 700px;
+			 margin: 60px;
+	         }
+	    .bg2{height: 600px;
+	    	  background: linear-gradient(#000000, #4741FF, #FFFFFF);
+	    	}
+	    .bg3{background-image: url('4.png');
+	    	 background-repeat: no-repeat;
+			 background-size: contain;
+			 background-position: center;
+			 height: 1100px;
+			 margin: 100px;
+	         }
+	    .fade{height: 100px;
+	    	  background: linear-gradient(#000000, #4741FF, #FFFFFF);
+	    	 }
+	    .tb{padding: 400px;
+	        }
+	    .tb1{background-color:#FBFBFB;
+	        color: black;
+	        }
+	    .tb2{width: 370px;
+	    	margin: 0 auto;
+	        text-align: left;
+	        word-break: break-word;
+	        position: relative;
+	        top: 117px;
+	        }
+	    .tb3{background-color: #4741FF;
+	    	padding:50px 0;
+	         }
+	    .tb4{background-color: white;
+	         color: black;
+	    	padding:50px 0;
+	         }    
+	    .tb5{padding: 500px 850px;
+	    	overflow-x: hidden;
+	    	 }
+	    .tb6{margin: 560px 0 300px 300px;}
+	    .tb7{margin: 500px 200px 300px 0;}
+	    .img1{display: flex;
+	    	  justify-content: flex-start;
+	    	  align-items: flex-start;
+	    	  gap: 400px;
+	    	  }
+	    .button{display: flex;
+	           gap: 120px;
+	           justify-content: center;
+	           position: relative;
+	           top: 110px;
+	           }
+	    .span a {color:#D8D8D8;
+	    	    text-decoration: none;
+	            }
+	    .span a:visited {color:#D8D8D8;
+	    	    text-decoration: none;
+	            } 
+	        .split{display: flex;
+			  flex-direction: column;
+			  align-items: center;
+			  gap:0;
+			  margin: 0;  
+			  padding: 0;
+			}
+			.split1,.split2,.split3,.split4{
+				display: flex;
+				flex-direction: row;
+				margin: 0;
+				padding: 0;
+				gap: 0;
+			}
+			.split img {
+			  width: 900px;           
+			  height: auto; 
+			  display: block;
+			}
+	    .m1{margin-top: 300px;
+	    	animation: curveMove 2s infinite ease-in-out;}
+	    .m2{margin-top: 250px;
+	    	margin-bottom: 350px;
+	    	animation: curveMove 2s infinite ease-in-out;}
+	    @keyframes curveMove{
+		  0%{transform:translateX(0) translateY(0);}
+		  50%{transform:translateX(80px) translateY(-30px);}
+		  100% {transform:translateX(0) translateY(0);}
+					
+	</style>
+</head>
+<body>
+	<section>
+		<div class="span">
+			<a href="#Home">Home</a>
+			<a href="#Intro">Intro</a>
+			<a href="#Description">Description</a>
+			<a href="#Example">Example</a>
+			<a href="#Finish">Finish</a>
+			<a href="#Footer">Footer</a>
+		</div>
+	</section>
+
+	<section id="Home"> 
+	    <div class="bg">
+	    	<div class="tb">
+			<h1 style="font-size: 90px; position: absolute; text-align: left; top: 114px; left:496px;">디자인된<br>게으름</h1>
+			<h1 style="font-size: 30px; position: absolute; text-align: left; top: 347px; left:886px;">우리는</h1>
+			<h1 style="font-size: 30px; position: absolute; text-align: left; top: 408px; left:1273px;">에<br>길들여져<br>있다</h1>
+			<p style="position: absolute;top: 200px; left: 819px; color:#969696;">사용자를 조종하는 디자인</p>
+		    </div>
+	    </div>
+	</section>
+
+	<div class="tb1">
+    <div class="fade"></div>
+	<section id="Intro">
+		<div class="img1">
+	    	<div class="tb6">
+		        <p style="text-align: left; font-size: 25px; font-weight: 600;">
+		    	이런 화면 보신적 있나요?
+		    	</p>
+		    	<p style="text-align: left;">
+		    	“이 웹사이트의 쿠키를 사용하겠습니까?”<br>“새로운 업데이트를 설치하시겠습니까?”<br>“자동결제를 허용합니다.”</p>
+		    </div>
+		    <div class="m1">
+		    <img src="5.png">
+		    </div>
+		</div>
+		<div class="img1">
+			<div class="m2">
+			    <img src="6.png">
+		    </div>
+		    <div class="tb7">
+		        <p style="text-align: right;">“서비스를 계속 이용하려면 동의가 필요합니다.”<br>“개인정보 이용약관에 동의하십니까?”</p>
+		    </div>
+		</div>
+	</section>
+
+	<section id="Description">
+			<h1 style="font-size: 30px; margin bottom: 100px; background-color: #DFDEFF; padding: 3px 20px; display: inline-block; border: 2px solid #4741FF;">모두 동의하시겠습니까?</h1>
+			<div class="bg1">
+				<div class="tb2">
+					<p>[개인정보 수집 및 이용 안내]<br><br>더 나은 서비스 제공을 위해 회원님의 개인정보를 수집 및 이용합니다.수집된 정보는 맞춤형 콘텐츠 제공, 이용 통계 분석, 서비스 품질 개선 및 고객 응대에 활용 됩니다.회사는 필요한 최소한의 정보만을 수집하며, 이용 목적이 달성된 후에는 관련 법령에 따라 안전하게 파기됩니다. 고객님은 개인정보 제공에 동의하지 않을 권리가 있으며, 미동의 시 일부 서비스 이용이 제한될 수 있습니다.자세한 내용은 [개인정보처리방침]에서 확인하실 수 있습니다...[더보기]</p>
+			        <p>개인정보 수집 및 이용에 동의하시겠습니까?</p>
+		        </div>
+		    <div class="button">
+		        <p style="background:#4741FF; padding: 14px 34px; border-radius: 10px; font-size: 27px; font-weight: 700; color: white;">동의</p>
+		        <p style="background-color:#D9D9D9; padding: 14px 34px; border-radius: 10px; font-size: 27px; font-weight: 700; color: white;">비동의</p>
+		    </div>
+            </div>
+	</section>
+    </div>
+
+	<section>
+		<h1>.<br>.<br>.<br>동의 하셨군요! (˶ᵔ ᵕ ᵔ˶)</h1>
+		<div class="bg6">
+			<div class="split">
+				<div class="split1">
+					  <img src="7.png">
+					  <img src="1.gif">
+				</div>
+				<div class="split2">
+					  <img src="3.gif">
+					  <img src="9.png">
+				</div>
+				<div class="split3">
+					  <img src="10.png">
+					  <img src="2.gif">
+				</div>
+				<div class="split4">
+					  <img src="4.gif">
+					  <img src="8.png">
+				</div>
+		    </div>
+		</div>
+	    <div class="tb5">
+	        <h1>그렇다면 개인정보 처리방식에 모두 동의한 것으로 간주하여</h1>
+	        <h1>사용자의 개인정보를 자유롭게 사용할 것을 대충 알립니다</h1>
+	        </div>
+	</section>
+
+	<section>
+		<img src="2.png">
+	</section>
+
+	<section>
+		<div class="bg3">
+			<p>위와 같이<br>사용자의 게으름을 유도해<br>이득을 취하는</p>
+			<h1>유도형 디자인</h1>
+			<h1>얼마나 조심하고 있었나요?</h1>
+	    </div>
+	</section>
+
+	<section>
+		<div class="tb3">
+		<p>“유도형 디자인은 더이상 낯설지 않다. 우리는 이미 그 구조와 흐름에 익숙해져 있다.”</p>
+	    </div>
+	</section>
+
+	<section>
+		<div class="tb4">
+			<h1 id="Example">유도형 디자인의 사례</h1>
+			<p style="font-size: 80px; color:green;">여기서부터 사진을 바꾸려하는 중이라 편집중입니다</p>
+		</div>
+	</section>
+
+	<section>=
+		<div class="bg2">
+			<h1>정기구독<br>자동갱신</h1>
+			<p>해지는 어렵게, 결제는 자동으로 구독 취소의 번거로움 이용함</p>
+			<h1>추천 옵션 포함</h1>
+			<p>추가 옵션이 이미 선택된 옵션을 상단에 제시함으로써 사용자는 기본옵션으로 인식 후 결제 정확한 정보 서치의 번거로움 이용</p>
+			<h1>가짜 긴급성<br>디자인</h1>
+			<p>지금 결정하지 않으면 손해 본다는 압박을 가함으로써 가격을 제대로 다시 따져볼 시간을 부족하게 만들고, 촉박한 마음 때문에 빠르게 결제하게 됨</p>
+		</div>
+	</section>
+
+	<section>
+		
+	</section>
+
+	<section>
+		
+	</section>
+
+	<section>
+		
+	</section>
+</body>
+</html>
